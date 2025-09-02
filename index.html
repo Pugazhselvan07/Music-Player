@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="menu_side">
+            <h1>Playlists</h1>
+            <div class="playlists">
+                <h4 class="active "><span></span><i class="bi bi-music-note-beamed"></i>playlists</h4>
+                <h4><span></span><i class="bi bi-music-note-beamed"></i>Last Listened</h4>
+                <h4><span></span><i class="bi bi-music-note-beamed"></i>Recommended</h4>
+            </div>
+            <div class="menu_song">
+                <li class="songItem">
+                    <span>01</span>
+                    <img src="image/1.webp" alt="">
+                    <h5>Bejaara Anaan <br>
+                      <div class="subtitle">Bejaara Anaan</div>
+                    </h5>
+                    <i class="bi playlistsplay bi-play-circle" id="1"></i>
+                </li>
+                <li class="songItem">
+                    <span>02</span>
+                    <img src="image/2.jpg" alt="">
+                    <h5>Gaana Karunguyile <br>
+                        <div class="subtitle">Gaana Karunguyile</div>
+                    </h5>
+                    <i class="bi playlistsplay bi-play-circle" id="2"></i>
+                </li>
+                <li class="songItem">
+                    <span>03</span>
+                    <img src="image/3.jpg" alt="">
+                    <h5>kondukulla Enna Vechi <br>
+                        <div class="subtitle">kondukulla Enna Vechi </div>
+                    </h5>
+                    <i class="bi playlistsplay bi-play-circle" id="3"></i>
+                </li>
+                <li class="songItem">
+                    <span>04</span>
+                    <img src="image/4.jpg" alt="">
+                    <h5>Nane Indiran<br>
+                        <div class="subtitle">Nane Indiran</div>
+                    </h5>
+                    <i class="bi playlistsplay bi-play-circle" id="4"></i>
+                </li>
+                <li class="songItem">
+                    <span>05</span>
+                    <img src="image/5.jpg" alt="">
+                    <h5>Nan Pudicha Mosakuttiyae <br>
+                        <div class="subtitle">Nan Pudicha Mosakuttiyae</div>
+                    </h5>
+                    <i class="bi playlistsplay bi-play-circle" id="5"></i>
+                </li>
+                <li class="songItem">
+                    <span>06</span>
+                    <img src="image/6.png" alt="">
+                    <h5>Nangai <br>
+                        <div class="subtitle">Nangai</div>
+                    </h5>
+                    <i class="bi playlistsplay bi-play-circle" id="6"></i>
+                </li>
+                <li class="songItem">
+                    <span>07</span>
+                    <img src="image/7.jpg" alt="">
+                    <h5>Oru Pathi Kathavu Neeyadi<br>
+                        <div class="subtitle">Oru Pathi Kathavu Neeyadi</div>
+                    </h5>
+                    <i class="bi playlistsplay bi-play-circle" id="7"></i>
+                </li>
+                <li class="songItem">
+                    <span>08</span>
+                    <img src="image/8.jpg" alt="">
+                    <h5>Oruthi Melae  <br>
+                        <div class="subtitle">Oruthi Melae </div>
+                    </h5>
+                    <i class="bi playlistsplay bi-play-circle" id="8"></i>
+                </li>
+                
+                <li class="songItem">
+                    <span>09</span>
+                    <img src="image/9.jpg" alt="">
+                    <h5>Pookal Pokkum Tharunam <br>
+                        <div class="subtitle">Pookal Pokkum Tharunam</div>
+                    </h5>
+                    <i class="bi playlistsplay bi-play-circle" id="9"></i>
+                </li>
+                <li class="songItem">
+                    <span>10</span>
+                    <img src="image/10.webp" alt="">
+                    <h5>Varaha Nadhikara Oram <br>
+                        <div class="subtitle">Varaha Nadhikara Oram</div>
+                    </h5>
+                    <i class="bi playlistsplay bi-play-circle" id="10"></i>
+                </li>
+                <li class="songItem">
+                    <span>11</span>
+                    <img src="image/11.jpg" alt="">
+                    <h5>Vennilave vennilave<br>
+                        <div class="subtitle">Vennilave vennilave</div>
+                    </h5>
+                    <i class="bi playlistsplay bi-play-circle" id="11"></i>
+                </li>
+                <li class="songItem">
+                    <span>12</span>
+                    <img src="image/12.jpeg" alt="">
+                    <h5>Power pandi <br>
+                        <div class="subtitle">Power pandi</div>
+                    </h5>
+                    <i class="bi playlistsplay bi-play-circle" id="12"></i>
+                </li>
+                 <li class="songItem">
+                    <span>13</span>
+                    <img src="image/13.jpg" alt="">
+                    <h5>Power pandi <br>
+                        <div class="subtitle">Nelavattam Nathiyila</div>
+                    </h5>
+                    <i class="bi playlistsplay bi-play-circle" id="13"></i>
+                </li>
+                <li class="songItem">
+                    <span>14</span>
+                    <img src="image/14.jpeg" alt="">
+                    <h5>Jal Jal osai <br>
+                        <div class="subtitle">Jal Jal osai</div>
+                    </h5>
+                    <i class="bi playlistsplay bi-play-circle" id="14"></i>
+                </li>
+            </div>
+        </div>
+        <div class="song_side">
+            <nav>
+                <ul>
+                    <li>Playlists <span></span></li>
+                    <li><a href="#Settings">Settings</a></li>
+                    <li><a href="#My Library">My Library</a></li>
+                </ul>
+                <div class="search">
+                    <i class="bi bi-search"></i>
+                    <input type="text" placeholder="Search music..">
+                </div>
+                <div class="user">
+                    <img src="image/vibeflow logo.png " alt="">
+                </div>
+            </nav>
+            <!-- Last Seen Songs Section -->
+             <div class="last-seen">
+               <h1>🎧 Last Seen Songs</h1>
+               <p>Your recently played tracks—just one click away.</p>
+               <div class="last-seen-container"></div>
+             </div>
+
+            
+             <div class="popular_song">
+                <div class="h4">
+                    <h4>Popular Song</h4>
+                    <div class="btn_s">
+                        <i class="bi bi-arrow-left-short" id="pop_song_left"></i>
+                        <i class="bi bi-arrow-right-short" id="pop_song_right"></i>
+                    </div>
+                </div>
+                <div class="pop_song">
+                   
+                 <li class="songItem">
+                        <div class="img_play">
+                            <img src="image/1.webp" alt="">
+                            <i class="bi bi-play-circle-fill" id="1"></i>
+                        </div>
+                        <h5>Bejaara Anaan <br>
+                          <div class="subtitle">Bejaara Anaan</div>
+                        </h5>
+                </li> 
+                 <li class="songItem">
+                        <div class="img_play">
+                            <img src="image/2.jpg" alt="">
+                            <i class="bi bi-play-circle-fill" id="2"></i>
+                        </div>
+                        <h5>Gaana Karunguyile<br>
+                          <div class="subtitle">Gaana Karunguyile</div>
+                        </h5>
+                </li> 
+                 <li class="songItem">
+                        <div class="img_play">
+                            <img src="image/3.jpg" alt="">
+                            <i class="bi bi-play-circle-fill" id="3"></i>
+                        </div>
+                        <h5>Kondukulla Enna Vechi  <br>
+                          <div class="subtitle">Kondukulla Enna Vechi </div>
+                        </h5>
+                </li> 
+                 <li class="songItem">
+                        <div class="img_play">
+                            <img src="image/4.jpg" alt="">
+                            <i class="bi bi-play-circle-fill" id="4"></i>
+                        </div>
+                        <h5>Nane Indiran <br>
+                          <div class="subtitle">Nane Indiran</div>
+                        </h5>
+                </li> 
+                 <li class="songItem">
+                        <div class="img_play">
+                            <img src="image/5.jpg" alt="">
+                            <i class="bi bi-play-circle-fill" id="5"></i>
+                        </div>
+                        <h5>Nan Pudicha Mosakuttiyae  <br>
+                          <div class="subtitle">Nan Pudicha Mosakuttiyae </div>
+                        </h5>
+                </li> 
+                 <li class="songItem">
+                        <div class="img_play">
+                            <img src="image/6.png" alt="">
+                            <i class="bi bi-play-circle-fill" id="6"></i>
+                        </div>
+                        <h5>Nangai <br>
+                          <div class="subtitle">Nangai</div>
+                        </h5>
+                </li> 
+                 <li class="songItem">
+                        <div class="img_play">
+                            <img src="image/7.jpg" alt="">
+                            <i class="bi bi-play-circle-fill" id="7"></i>
+                        </div>
+                        <h5>Oru Pathi Kathavu Neeyadi <br>
+                          <div class="subtitle">Oru Pathi Kathavu Neeyadi</div>
+                        </h5>
+                </li> 
+                 <li class="songItem">
+                        <div class="img_play">
+                            <img src="image/8.jpg" alt="">
+                            <i class="bi bi-play-circle-fill" id="8"></i>
+                        </div>
+                        <h5>Oruthi Melae <br>
+                          <div class="subtitle">Oruthi Melae</div>
+                        </h5>
+                </li> 
+                <li class="songItem">
+                        <div class="img_play">
+                            <img src="image/9.jpg" alt="">
+                            <i class="bi bi-play-circle-fill" id="9"></i>
+                        </div>
+                        <h5>Pookal Pokkum Tharunam  <br>
+                          <div class="subtitle">Pookal Pokkum Tharunam </div>
+                        </h5>
+                </li> 
+                <li class="songItem">
+                        <div class="img_play">
+                            <img src="image/10.webp" alt="">
+                            <i class="bi bi-play-circle-fill" id="10"></i>
+                        </div>
+                        <h5>Varaha Nadhikara Oram<br>
+                          <div class="subtitle">Varaha Nadhikara Oram</div>
+                        </h5>
+                </li> 
+                <li class="songItem">
+                        <div class="img_play">
+                            <img src="image/11.jpg" alt="">
+                            <i class="bi bi-play-circle-fill" id="11"></i>
+                        </div>
+                        <h5>Vennilave vennilave <br>
+                          <div class="subtitle">Vennilave vennilave</div>
+                        </h5>
+                </li> 
+                <li class="songItem">
+                        <div class="img_play">
+                            <img src="image/12.jpeg" alt="">
+                            <i class="bi bi-play-circle-fill" id="12"></i>
+                        </div>
+                        <h5>Power pandi<br>
+                          <div class="subtitle">Power pandi </div>
+                        </h5>
+                </li> 
+                </div>
+            </div>
+            <div class="popular_artists">
+                 <div class="h4">
+                    <h4>Popular Artists</h4>
+                    <div class="btn_s">
+                        <i class="bi bi-arrow-left-short" id="pop_art_left"></i>
+                        <i class="bi bi-arrow-right-short" id="pop_art_right"></i>
+                    </div>
+                 </div>
+                 <div class="item Artists_bx">
+                    <li>
+                        <img src="image/Anirudh.jpg" alt="">
+                    </li>
+                     
+                    <li>
+                        <img src="image/yuvan shankar raja.jpg" alt="">
+                    </li>
+                    <li>
+                        <img src="image/vijay antony.jpg" alt="">
+                    </li>
+                    <li>
+                        <img src="image/Thaman.jpg" alt="">
+                    </li>
+                    <li>
+                        <img src="image/SPB.jpg" alt="">
+                    </li> 
+                    <li>
+                        <img src="image/sid sriram.webp" alt="">
+                    </li> 
+                    <li>
+                        <img src="image/shreya ghoshal.jpg" alt="">
+                    </li>
+                     <li>
+                        <img src="image/shankar.jpg" alt="">
+                    </li>
+                     <li>
+                        <img src="image/Karthik.webp" alt="">
+                    </li>
+                     <li>
+                        <img src="image/Illaya Raja.jpg" alt="">
+                    </li>
+                     <li>
+                        <img src="image/Hip Hop Tamizha.jpg" alt="">
+                    </li>
+                     <li>
+                        <img src="image/Hariharan.jpg" alt="">
+                    </li>
+                     <li>
+                        <img src="image/GV Prakash.jpg" alt="">
+                    </li>
+                     <li>
+                        <img src="image/DSP.jpg" alt="">
+                    </li>
+                     <li>
+                        <img src="image/Deva.jpg" alt="">
+                    </li>
+                     <li>
+                        <img src="image/Chinmayi.webp" alt="">
+                    </li>
+                     <li>
+                        <img src="image/AR Rahman.jpg" alt="">
+                    </li>
+                 </div>
+            </div>
+        </div>
+
+
+        <div class="master_play">
+            <div class="wave" id="wave">
+                <div class="wave1"></div>
+                <div class="wave1"></div>
+                <div class="wave1"></div>
+            </div>
+            <img src="image/vibeflow logo.png" alt="" id="poster_master_play">
+
+
+            <h5 id="title">
+                VibeFlow
+            </h5>
+            <div class="icon">
+                <i class="bi shuffle bi-music-note-beamed">next</i>
+                <i class="bi bi-skip-start-fill"></i>
+                <i class="bi bi-play-fill" id="masterplay"></i>
+                <i class="bi bi-skip-end-fill"></i>
+                <i class="bi bi-cloud-arrow-down-fill" id="download_music"></i>
+            </div>
+            <span id="currentstart">0:00</span>
+            <div class="bar">
+                <input type="range" id="seek" value="0" min="0" max="100">
+                <div class="bar2" id="bar2"></div>
+                <div class="dot"></div>
+            </div>
+            <span id="currentEnd">0:30</span>
+            <div class="vol">
+                <i class="bi bi-volume-down-fill" id="vol_icon"></i>
+                <input type="range" min="0" max="100" id="vol">
+                <div class="vol_bar"></div>
+                <div class="dot" id="vol_dot"></div>
+            </div>
+        </div>
+       
+    </header>
+    <script src="app.js"></script>
+</body>
+
+</html>
